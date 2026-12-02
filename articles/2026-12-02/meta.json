@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "title": "\"AI \u5347\u7ea7\u7684\u79d8\u5bc6\u4e0d\u5728\u6a21\u578b\u91cc\uff1aLilian Weng \u8bf4\u900f\u4e86\uff0c\u666e\u901a\u4eba\u771f\u6b63\u7684\u6760\u6746\u5728 Harness \u5c42\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-02",
+  "media_id": "",
+  "archived_at": "2026-12-02T09:44:46+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
