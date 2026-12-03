@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "title": "\"AI \u7092\u80a1\u7cfb\u7edf\u5df2\u7ecf\u4eba\u4eba\u80fd\u642d\uff0c\u5238\u5546\u7814\u7a76\u5458\u5b9e\u6d4b\u56db\u53ea\u7968\u540e\uff0c\u53d1\u73b0\u4e86\u666e\u901a\u4eba\u771f\u6b63\u7f3a\u7684\u90a3\u5757\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-03",
+  "media_id": "",
+  "archived_at": "2026-12-03T09:34:59+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
