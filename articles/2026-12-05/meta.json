@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-05",
+  "title": "\"Anthropic \u628a\"\u4f1a\u5e72\u6d3b\"\u88c5\u8fdb\u6280\u80fd\uff0c\u534e\u6cf0\u628a\u5b83\u5f00\u6210\u5de5\u5382\uff1a\u666e\u901a\u4eba\u7684\u624b\u827a\uff0c\u7b2c\u4e00\u6b21\u53ef\u4ee5\u81ea\u5df1\u590d\u5229\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-05",
+  "media_id": "",
+  "archived_at": "2026-12-05T10:18:43+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
