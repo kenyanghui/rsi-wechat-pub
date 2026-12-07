@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "title": "\"AI \u8dd1\u4e86\u51e0\u5341\u8f6e\u8fed\u4ee3\uff0c\u5410\u51fa\u4e00\u4e2a\u590f\u666e 1.8 \u7684\u56e0\u5b50\uff0c\u7136\u540e\u5b9e\u76d8\u5d29\u4e86\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-07",
+  "media_id": "",
+  "archived_at": "2026-12-07T10:06:55+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
