@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "title": "\"2026 \u5e74 AI\u7a7f\u8d8a\u4e86Tool\uff5cWork\uff08\u8111\u529b\uff09\uff0c\u4ece\u88ab\u4f60\u7528\uff5c\u9886\u5bfc\u4f60\"",
+  "source_pipeline": "/root/agents/shared/pipeline-manual/2026-12-09-tool-to-work",
+  "media_id": "",
+  "archived_at": "2026-12-09T11:31:58+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
