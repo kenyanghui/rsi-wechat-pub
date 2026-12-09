@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "title": "\"GitHub \u51e0\u4e07\u661f\u7684\u91cf\u5316\u9879\u76ee\uff0c\u6700\u503c\u94b1\u7684\u4e1c\u897f\u4e0d\u5728 README \u6536\u76ca\u66f2\u7ebf\u91cc\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-09",
+  "media_id": "",
+  "archived_at": "2026-12-09T10:48:35+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
