@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "title": "\"\u9012\u5f52\u9636\u68af\u624d\u722c\u52300.5\uff1a\u7530\u6e0a\u680b\u8c08\u9012\u5f52\u81ea\u6211\u6539\u8fdb\u7684\u4e07\u5b57\u8bbf\u8c08\uff0c\u85cf\u7740\u4e00\u4efd3-5\u5e74\u751f\u5b58\u6307\u5357\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-11",
+  "media_id": "",
+  "archived_at": "2026-12-11T11:13:39+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
