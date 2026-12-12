@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-12",
+  "title": "\"\u7761\u540e\u6536\u5165\u591a\u4e86\u6761\u7ba1\u9053\uff1a\u51cc\u66683\u70b917\u5206\uff0c\u4f60\u7684Skill\u88ab\u53e6\u4e00\u4e2aAI\u75280.22\u7f8e\u5143\u96c7\u8d70\u4e86\"",
+  "source_pipeline": "/root/agents/shared/pipeline/2026-12-12",
+  "media_id": "",
+  "archived_at": "2026-12-12T12:01:16+08:00",
+  "files": {
+    "article": "article.md",
+    "cover": "cover.png",
+    "images_dir": "images/"
+  }
+}
